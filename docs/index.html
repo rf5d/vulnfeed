@@ -133,13 +133,13 @@
       <h1>Трекер уязвимостей и вендоров</h1>
       <p class="note" style="margin-top:5px">Новости вендоров, EOL и EOS, уязвимости из CISA KEV и NVD. Сборка автоматическая, правки руками затираются следующим прогоном.</p>
     </div>
-    <div class="stamp">собрано<br><b>16.12.2026 16:28 UTC</b></div>
+    <div class="stamp">собрано<br><b>17.12.2026 12:03 UTC</b></div>
   </header>
 
   <nav>
     <a href="#summary">Сводка</a>
-    <a href="#news">Новости вендоров<span class="badge" data-count="news">93</span></a>
-    <a href="#fresh">Свежие уязвимости<span class="badge" data-count="fresh">8</span></a>
+    <a href="#news">Новости вендоров<span class="badge" data-count="news">94</span></a>
+    <a href="#fresh">Свежие уязвимости<span class="badge" data-count="fresh">9</span></a>
     <a href="#park">Весь парк<span class="badge">65</span></a>
     <a href="#changes">Изменения</a>
     <a href="#runs">Прогоны</a>
@@ -147,7 +147,7 @@
 
   <div class="filters">
     <button class="fbtn" data-v="all" aria-pressed="true">Все вендоры</button>
-    <button class="fbtn" data-v="Zyxel" aria-pressed="false">Zyxel 22</button>
+    <button class="fbtn" data-v="Zyxel" aria-pressed="false">Zyxel 23</button>
     <button class="fbtn" data-v="Fortinet" aria-pressed="false">Fortinet 17</button>
     <button class="fbtn" data-v="MikroTik" aria-pressed="false">MikroTik 11</button>
     <button class="fbtn" data-v="Ubiquiti" aria-pressed="false">Ubiquiti 7</button>
@@ -172,7 +172,7 @@
       <div style="display:flex;flex-direction:column;gap:10px">
         <div class="sec-head">
           <h2>Новости вендоров · последние 10</h2>
-          <span class="sec-note"><a href="#news">все 93 →</a></span>
+          <span class="sec-note"><a href="#news">все 94 →</a></span>
         </div>
         <div class="card" data-list>
 <div class="item hot" data-vendor="MikroTik" data-id="v:d99ce6dd55e3193d">
@@ -188,6 +188,14 @@
   <div>
     <div class="ttl"><span class="kind eol">EOL</span><a href="https://www.dahuasecurity.com/uk/newsEvents/productUsePolicy" target="_blank" rel="noopener">По политике EOS: домофония, интерком и охранное — до 31.12.2026</a></div>
     <div class="meta">Dahua</div>
+  </div>
+  <button class="done" type="button" title="Отметить обработанным" aria-label="Отметить обработанным">✓</button>
+</div>
+<div class="item" data-vendor="Ubiquiti" data-id="v:c4d5a047d982a96e">
+  <time>2026-12-17</time>
+  <div>
+    <div class="ttl"><span class="kind new">АНОНС</span><a href="https://blog.ui.com/article/introducing-unifi-remote" target="_blank" rel="noopener">Introducing UniFi Remote</a></div>
+    <div class="meta">Ubiquiti</div>
   </div>
   <button class="done" type="button" title="Отметить обработанным" aria-label="Отметить обработанным">✓</button>
 </div>
@@ -247,22 +255,14 @@
   </div>
   <button class="done" type="button" title="Отметить обработанным" aria-label="Отметить обработанным">✓</button>
 </div>
-<div class="item" data-vendor="Ubiquiti" data-id="v:b6f69bedd049e1ee">
-  <time>2026-11-28</time>
-  <div>
-    <div class="ttl"><span class="kind new">АНОНС</span><a href="https://blog.ui.com/article/introducing-unifi-cloud-storage" target="_blank" rel="noopener">Introducing UniFi Cloud Storage</a></div>
-    <div class="meta">Ubiquiti</div>
-  </div>
-  <button class="done" type="button" title="Отметить обработанным" aria-label="Отметить обработанным">✓</button>
-</div>
           <div class="empty hidden" data-empty>По этому фильтру записей нет</div>
         </div>
       </div>
 
       <div style="display:flex;flex-direction:column;gap:10px">
         <div class="sec-head">
-          <h2>Уязвимости · топ 8</h2>
-          <span class="sec-note"><a href="#fresh">все 8 →</a></span>
+          <h2>Уязвимости · топ 9</h2>
+          <span class="sec-note"><a href="#fresh">все 9 →</a></span>
         </div>
         <div class="card" data-list>
 <div class="row" data-vendor="Fortinet" data-id="c:CVE-2026-147577">
@@ -275,6 +275,18 @@
   </div>
   <div>
 <span class="chip bad">KEV</span>  </div>
+  <button class="done" type="button" title="Отметить обработанным" aria-label="Отметить обработанным">✓</button>
+</div>
+<div class="row" data-vendor="Zyxel" data-id="c:CVE-2022-0342">
+  <div class="score crit">
+    9.8<small>CVSS</small>
+  </div>
+  <div>
+    <div class="cid"><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-0342" target="_blank" rel="noopener">CVE-2022-0342</a></div>
+    <div class="vend">Zyxel</div>
+  </div>
+  <div>
+  </div>
   <button class="done" type="button" title="Отметить обработанным" aria-label="Отметить обработанным">✓</button>
 </div>
 <div class="row" data-vendor="Zyxel" data-id="c:CVE-2026-79614">
@@ -371,7 +383,7 @@
   <section id="news">
     <div class="sec-head">
       <h2>Новости вендоров · EOL, EOS, анонсы, прошивки</h2>
-      <span class="sec-note">93 записей · <a href="#top">наверх</a></span>
+      <span class="sec-note">94 записей · <a href="#top">наверх</a></span>
     </div>
     <div class="card" data-list>
 <div class="item hot" data-vendor="MikroTik" data-id="v:d99ce6dd55e3193d">
@@ -388,6 +400,14 @@
     <div class="ttl"><span class="kind eol">EOL</span><a href="https://www.dahuasecurity.com/uk/newsEvents/productUsePolicy" target="_blank" rel="noopener">По политике EOS: домофония, интерком и охранное — до 31.12.2026</a></div>
     <div class="meta">Dahua</div>
 <div class="body">Сетевое транспортное (PFS4218-16ET-190, PFS4226-24ET-240) и дисплеи LM43-S400, LM55-S400 — до 31.12.2027. Даты из документа политики: датированных бюллетеней Dahua не публикует.</div>  </div>
+  <button class="done" type="button" title="Отметить обработанным" aria-label="Отметить обработанным">✓</button>
+</div>
+<div class="item" data-vendor="Ubiquiti" data-id="v:c4d5a047d982a96e">
+  <time>2026-12-17</time>
+  <div>
+    <div class="ttl"><span class="kind new">АНОНС</span><a href="https://blog.ui.com/article/introducing-unifi-remote" target="_blank" rel="noopener">Introducing UniFi Remote</a></div>
+    <div class="meta">Ubiquiti</div>
+  </div>
   <button class="done" type="button" title="Отметить обработанным" aria-label="Отметить обработанным">✓</button>
 </div>
 <div class="item" data-vendor="MikroTik" data-id="v:304d3705c7b9a105">
@@ -1131,7 +1151,7 @@
   <section id="fresh">
     <div class="sec-head">
       <h2>Свежие уязвимости · за 60 дней</h2>
-      <span class="sec-note">8 записей · 1 в KEV · с 2026-10-17 · <a href="#top">наверх</a></span>
+      <span class="sec-note">9 записей · 1 в KEV · с 2026-10-18 · <a href="#top">наверх</a></span>
     </div>
     <div class="card" data-list>
 <div class="row" data-vendor="Fortinet" data-id="c:CVE-2026-147577">
@@ -1144,6 +1164,18 @@
 <div class="desc">Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.</div>  </div>
   <div>
 <span class="chip bad">KEV</span>  </div>
+  <button class="done" type="button" title="Отметить обработанным" aria-label="Отметить обработанным">✓</button>
+</div>
+<div class="row" data-vendor="Zyxel" data-id="c:CVE-2022-0342">
+  <div class="score crit">
+    9.8<small>CVSS</small>
+  </div>
+  <div>
+    <div class="cid"><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-0342" target="_blank" rel="noopener">CVE-2022-0342</a></div>
+    <div class="vend">Zyxel</div>
+<div class="desc">An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an attacker to bypass the web authentication and obtain administrative access of the device.</div>  </div>
+  <div>
+  </div>
   <button class="done" type="button" title="Отметить обработанным" aria-label="Отметить обработанным">✓</button>
 </div>
 <div class="row" data-vendor="Zyxel" data-id="c:CVE-2026-79614">
@@ -2057,6 +2089,38 @@ resulting in a denial of service.</div>  </div>
     </div>
     <div class="card">
       <div class="ev">
+        <time>2026-12-17 12:03</time>
+        <div><b>CVE-2022-0342</b> (Zyxel) — cvss: None → <b>9.8</b></div>
+      </div>
+      <div class="ev">
+        <time>2026-12-17 12:03</time>
+        <div><b>CVE-2022-0342</b> (Zyxel) — in_kev: 1 → <b>0</b></div>
+      </div>
+      <div class="ev">
+        <time>2026-12-17 12:03</time>
+        <div><b>CVE-2022-0342</b> (Zyxel) — description: Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device. → <b>An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an attacker to bypass the web authentication and obtain administrative access of the device.</b></div>
+      </div>
+      <div class="ev">
+        <time>2026-12-17 12:03</time>
+        <div><b>CVE-2022-0342</b> (Zyxel) — last_modified: None → <b>2026-12-16T21:19:27.690</b></div>
+      </div>
+      <div class="ev">
+        <time>2026-12-17 12:03</time>
+        <div><b>CVE-2026-7273</b> (Zyxel) — in_kev: 1 → <b>0</b></div>
+      </div>
+      <div class="ev">
+        <time>2026-12-17 12:03</time>
+        <div><b>CVE-2026-7273</b> (Zyxel) — description: Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request. → <b>A stack-based buffer overflow vulnerability in the CGI program of Zyxel GS1900-48HPv2 firmware versions through 2.90(ABTQ.1)C0 could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.</b></div>
+      </div>
+      <div class="ev">
+        <time>2026-12-17 12:02</time>
+        <div><b>CVE-2026-7273</b> (Zyxel) — in_kev: 0 → <b>1</b></div>
+      </div>
+      <div class="ev">
+        <time>2026-12-17 12:02</time>
+        <div><b>CVE-2026-7273</b> (Zyxel) — description: A stack-based buffer overflow vulnerability in the CGI program of Zyxel GS1900-48HPv2 firmware versions through 2.90(ABTQ.1)C0 could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request. → <b>Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.</b></div>
+      </div>
+      <div class="ev">
         <time>2026-12-16 16:28</time>
         <div><b>CVE-2026-124634</b> (Zyxel) — last_modified: 2026-12-15T15:17:58.150 → <b>2026-12-16T05:18:45.843</b></div>
       </div>
@@ -2184,38 +2248,6 @@ resulting in a denial of service.</div>  </div>
         <time>2026-12-09 19:37</time>
         <div><b>CVE-2026-7273</b> (Zyxel) — in_kev: 0 → <b>1</b></div>
       </div>
-      <div class="ev">
-        <time>2026-12-09 19:37</time>
-        <div><b>CVE-2026-7273</b> (Zyxel) — description: A stack-based buffer overflow vulnerability in the CGI program of Zyxel GS1900-48HPv2 firmware versions through 2.90(ABTQ.1)C0 could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request. → <b>Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.</b></div>
-      </div>
-      <div class="ev">
-        <time>2026-12-08 17:25</time>
-        <div><b>CVE-2026-7273</b> (Zyxel) — in_kev: 1 → <b>0</b></div>
-      </div>
-      <div class="ev">
-        <time>2026-12-08 17:25</time>
-        <div><b>CVE-2026-7273</b> (Zyxel) — description: Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request. → <b>A stack-based buffer overflow vulnerability in the CGI program of Zyxel GS1900-48HPv2 firmware versions through 2.90(ABTQ.1)C0 could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.</b></div>
-      </div>
-      <div class="ev">
-        <time>2026-12-08 17:24</time>
-        <div><b>CVE-2026-7273</b> (Zyxel) — in_kev: 0 → <b>1</b></div>
-      </div>
-      <div class="ev">
-        <time>2026-12-08 17:24</time>
-        <div><b>CVE-2026-7273</b> (Zyxel) — description: A stack-based buffer overflow vulnerability in the CGI program of Zyxel GS1900-48HPv2 firmware versions through 2.90(ABTQ.1)C0 could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request. → <b>Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.</b></div>
-      </div>
-      <div class="ev">
-        <time>2026-12-07 17:50</time>
-        <div><b>CVE-2026-7273</b> (Zyxel) — in_kev: 1 → <b>0</b></div>
-      </div>
-      <div class="ev">
-        <time>2026-12-07 17:50</time>
-        <div><b>CVE-2026-7273</b> (Zyxel) — description: Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request. → <b>A stack-based buffer overflow vulnerability in the CGI program of Zyxel GS1900-48HPv2 firmware versions through 2.90(ABTQ.1)C0 could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.</b></div>
-      </div>
-      <div class="ev">
-        <time>2026-12-07 17:49</time>
-        <div><b>CVE-2020-9054</b> (Zyxel) — in_kev: 0 → <b>1</b></div>
-      </div>
     </div>
   </section>
 
@@ -2226,20 +2258,20 @@ resulting in a denial of service.</div>  </div>
       <span class="sec-note"><a href="#top">наверх</a></span>
     </div>
     <div class="card"><div class="runs">
-      <span class="run " title="">12-16 16:28 vendor:mikrotik <built-in method items of dict object at 0x7f74be355640></span>
-      <span class="run " title="">12-16 16:28 vendor:ubiquiti <built-in method items of dict object at 0x7f74be355600></span>
-      <span class="run " title="">12-16 16:28 nvd <built-in method items of dict object at 0x7f74be3555c0></span>
-      <span class="run " title="">12-16 16:28 curated <built-in method items of dict object at 0x7f74be355580></span>
-      <span class="run " title="">12-16 16:27 kev <built-in method items of dict object at 0x7f74be355540></span>
-      <span class="run " title="">12-16 01:43 vendor:mikrotik <built-in method items of dict object at 0x7f74be3554c0></span>
-      <span class="run " title="">12-16 01:43 vendor:ubiquiti <built-in method items of dict object at 0x7f74be355480></span>
-      <span class="run " title="">12-16 01:43 nvd <built-in method items of dict object at 0x7f74be355440></span>
-      <span class="run " title="">12-16 01:43 curated <built-in method items of dict object at 0x7f74be355400></span>
-      <span class="run " title="">12-16 01:42 kev <built-in method items of dict object at 0x7f74be355500></span>
-      <span class="run " title="">12-14 23:50 vendor:mikrotik <built-in method items of dict object at 0x7f74be3553c0></span>
-      <span class="run " title="">12-14 23:50 vendor:ubiquiti <built-in method items of dict object at 0x7f74be355380></span>
-      <span class="run " title="">12-14 23:50 nvd <built-in method items of dict object at 0x7f74be355340></span>
-      <span class="run " title="">12-14 23:50 curated <built-in method items of dict object at 0x7f74be354bc0></span>
+      <span class="run " title="">12-17 12:03 vendor:mikrotik <built-in method items of dict object at 0x7072440b5600></span>
+      <span class="run " title="">12-17 12:03 vendor:ubiquiti <built-in method items of dict object at 0x7072440b55c0></span>
+      <span class="run " title="">12-17 12:03 nvd <built-in method items of dict object at 0x7072440b5580></span>
+      <span class="run " title="">12-17 12:03 curated <built-in method items of dict object at 0x7072440b5540></span>
+      <span class="run " title="">12-17 12:02 kev <built-in method items of dict object at 0x7072440b5500></span>
+      <span class="run " title="">12-16 16:28 vendor:mikrotik <built-in method items of dict object at 0x7072440b5480></span>
+      <span class="run " title="">12-16 16:28 vendor:ubiquiti <built-in method items of dict object at 0x7072440b5440></span>
+      <span class="run " title="">12-16 16:28 nvd <built-in method items of dict object at 0x7072440b5400></span>
+      <span class="run " title="">12-16 16:28 curated <built-in method items of dict object at 0x7072440b53c0></span>
+      <span class="run " title="">12-16 16:27 kev <built-in method items of dict object at 0x7072440b54c0></span>
+      <span class="run " title="">12-16 01:43 vendor:mikrotik <built-in method items of dict object at 0x7072440b5380></span>
+      <span class="run " title="">12-16 01:43 vendor:ubiquiti <built-in method items of dict object at 0x7072440b5340></span>
+      <span class="run " title="">12-16 01:43 nvd <built-in method items of dict object at 0x7072440b5300></span>
+      <span class="run " title="">12-16 01:43 curated <built-in method items of dict object at 0x7072440b52c0></span>
     </div></div>
     <p class="note">
       Красным — источник, который упал; наведи курсор, чтобы увидеть ошибку. Прогон при этом
