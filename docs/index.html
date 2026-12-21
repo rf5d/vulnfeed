@@ -133,14 +133,14 @@
       <h1>Трекер уязвимостей и вендоров</h1>
       <p class="note" style="margin-top:5px">Новости вендоров, EOL и EOS, уязвимости из CISA KEV и NVD. Сборка автоматическая, правки руками затираются следующим прогоном.</p>
     </div>
-    <div class="stamp">собрано<br><b>20.12.2026 11:21 UTC</b></div>
+    <div class="stamp">собрано<br><b>21.12.2026 13:46 UTC</b></div>
   </header>
 
   <nav>
     <a href="#summary">Сводка</a>
     <a href="#news">Новости вендоров<span class="badge" data-count="news">94</span></a>
-    <a href="#fresh">Свежие уязвимости<span class="badge" data-count="fresh">9</span></a>
-    <a href="#park">Весь парк<span class="badge">65</span></a>
+    <a href="#fresh">Свежие уязвимости<span class="badge" data-count="fresh">8</span></a>
+    <a href="#park">Весь парк<span class="badge">66</span></a>
     <a href="#changes">Изменения</a>
     <a href="#runs">Прогоны</a>
   </nav>
@@ -261,8 +261,8 @@
 
       <div style="display:flex;flex-direction:column;gap:10px">
         <div class="sec-head">
-          <h2>Уязвимости · топ 9</h2>
-          <span class="sec-note"><a href="#fresh">все 9 →</a></span>
+          <h2>Уязвимости · топ 8</h2>
+          <span class="sec-note"><a href="#fresh">все 8 →</a></span>
         </div>
         <div class="card" data-list>
 <div class="row" data-vendor="Fortinet" data-id="c:CVE-2026-147577">
@@ -308,18 +308,6 @@
   <div>
     <div class="cid"><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-31704" target="_blank" rel="noopener">CVE-2025-31704</a></div>
     <div class="vend">Dahua</div>
-  </div>
-  <div>
-  </div>
-  <button class="done" type="button" title="Отметить обработанным" aria-label="Отметить обработанным">✓</button>
-</div>
-<div class="row" data-vendor="MikroTik" data-id="c:CVE-2026-89035">
-  <div class="score crit">
-    9.1<small>CVSS</small>
-  </div>
-  <div>
-    <div class="cid"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-89035" target="_blank" rel="noopener">CVE-2026-89035</a></div>
-    <div class="vend">MikroTik</div>
   </div>
   <div>
   </div>
@@ -1151,7 +1139,7 @@
   <section id="fresh">
     <div class="sec-head">
       <h2>Свежие уязвимости · за 60 дней</h2>
-      <span class="sec-note">9 записей · 1 в KEV · с 2026-10-21 · <a href="#top">наверх</a></span>
+      <span class="sec-note">8 записей · 1 в KEV · с 2026-10-22 · <a href="#top">наверх</a></span>
     </div>
     <div class="card" data-list>
 <div class="row" data-vendor="Fortinet" data-id="c:CVE-2026-147577">
@@ -1198,18 +1186,6 @@
     <div class="cid"><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-31704" target="_blank" rel="noopener">CVE-2025-31704</a></div>
     <div class="vend">Dahua</div>
 <div class="desc">A vulnerability has been found in the Dahua Intelligent Connection Center. A remote attacker could send a specially crafted request to the affected system, allowing the attacker to execute arbitrary commands, resulting in remote code execution.</div>  </div>
-  <div>
-  </div>
-  <button class="done" type="button" title="Отметить обработанным" aria-label="Отметить обработанным">✓</button>
-</div>
-<div class="row" data-vendor="MikroTik" data-id="c:CVE-2026-89035">
-  <div class="score crit">
-    9.1<small>CVSS</small>
-  </div>
-  <div>
-    <div class="cid"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-89035" target="_blank" rel="noopener">CVE-2026-89035</a></div>
-    <div class="vend">MikroTik</div>
-<div class="desc">MikroTik RouterOS through 7.24.5 contains a session token replay vulnerability in the WebFig interface that allows attackers to bypass authentication by replaying captured session tokens across new ECDH sessions. The makeSessionKey function in libucrypto.so generates tokens using fixed salts without incorporating channel-specific or session-specific input, and the user service validates tokens against the login store without verifying channel context, enabling stolen tokens to grant persistent administrative access until the token store is explicitly cleared. This vulnerability extends the impact of CVE-2025-61481, which identified the underlying transport-layer exposure without a corresponding fix.</div>  </div>
   <div>
   </div>
   <button class="done" type="button" title="Отметить обработанным" aria-label="Отметить обработанным">✓</button>
@@ -1270,11 +1246,11 @@
   <section id="park">
     <div class="sec-head">
       <h2>Весь парк · активные угрозы вне окна</h2>
-      <span class="sec-note">65 записей · <a href="#top">наверх</a></span>
+      <span class="sec-note">66 записей · <a href="#top">наверх</a></span>
     </div>
     <div class="card">
       <details>
-        <summary>Показать полный список (65)</summary>
+        <summary>Показать полный список (66)</summary>
         <div data-list>
 <div class="row" data-vendor="Zyxel" data-id="c:CVE-2024-11667">
   <div class="score crit">
@@ -1963,6 +1939,18 @@ This issue affects WAH7601: through 20072026.</div>  </div>
   </div>
   <button class="done" type="button" title="Отметить обработанным" aria-label="Отметить обработанным">✓</button>
 </div>
+<div class="row" data-vendor="MikroTik" data-id="c:CVE-2026-89035">
+  <div class="score crit">
+    9.1<small>CVSS</small>
+  </div>
+  <div>
+    <div class="cid"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-89035" target="_blank" rel="noopener">CVE-2026-89035</a></div>
+    <div class="vend">MikroTik</div>
+<div class="desc">MikroTik RouterOS through 7.24.5 contains a session token replay vulnerability in the WebFig interface that allows attackers to bypass authentication by replaying captured session tokens across new ECDH sessions. The makeSessionKey function in libucrypto.so generates tokens using fixed salts without incorporating channel-specific or session-specific input, and the user service validates tokens against the login store without verifying channel context, enabling stolen tokens to grant persistent administrative access until the token store is explicitly cleared. This vulnerability extends the impact of CVE-2025-61481, which identified the underlying transport-layer exposure without a corresponding fix.</div>  </div>
+  <div>
+  </div>
+  <button class="done" type="button" title="Отметить обработанным" aria-label="Отметить обработанным">✓</button>
+</div>
 <div class="row" data-vendor="Zyxel" data-id="c:CVE-2026-7256">
   <div class="score ">
     8.8<small>CVSS</small>
@@ -2088,6 +2076,38 @@ resulting in a denial of service.</div>  </div>
       <span class="sec-note"><a href="#top">наверх</a></span>
     </div>
     <div class="card">
+      <div class="ev">
+        <time>2026-12-21 13:46</time>
+        <div><b>CVE-2022-0342</b> (Zyxel) — in_kev: 1 → <b>0</b></div>
+      </div>
+      <div class="ev">
+        <time>2026-12-21 13:46</time>
+        <div><b>CVE-2022-0342</b> (Zyxel) — description: Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device. → <b>An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an attacker to bypass the web authentication and obtain administrative access of the device.</b></div>
+      </div>
+      <div class="ev">
+        <time>2026-12-21 13:46</time>
+        <div><b>CVE-2026-7273</b> (Zyxel) — in_kev: 1 → <b>0</b></div>
+      </div>
+      <div class="ev">
+        <time>2026-12-21 13:46</time>
+        <div><b>CVE-2026-7273</b> (Zyxel) — description: Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request. → <b>A stack-based buffer overflow vulnerability in the CGI program of Zyxel GS1900-48HPv2 firmware versions through 2.90(ABTQ.1)C0 could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.</b></div>
+      </div>
+      <div class="ev">
+        <time>2026-12-21 13:45</time>
+        <div><b>CVE-2022-0342</b> (Zyxel) — in_kev: 0 → <b>1</b></div>
+      </div>
+      <div class="ev">
+        <time>2026-12-21 13:45</time>
+        <div><b>CVE-2022-0342</b> (Zyxel) — description: An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an attacker to bypass the web authentication and obtain administrative access of the device. → <b>Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.</b></div>
+      </div>
+      <div class="ev">
+        <time>2026-12-21 13:45</time>
+        <div><b>CVE-2026-7273</b> (Zyxel) — in_kev: 0 → <b>1</b></div>
+      </div>
+      <div class="ev">
+        <time>2026-12-21 13:45</time>
+        <div><b>CVE-2026-7273</b> (Zyxel) — description: A stack-based buffer overflow vulnerability in the CGI program of Zyxel GS1900-48HPv2 firmware versions through 2.90(ABTQ.1)C0 could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request. → <b>Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.</b></div>
+      </div>
       <div class="ev">
         <time>2026-12-20 11:21</time>
         <div><b>CVE-2022-0342</b> (Zyxel) — in_kev: 1 → <b>0</b></div>
@@ -2216,38 +2236,6 @@ resulting in a denial of service.</div>  </div>
         <time>2026-12-17 12:03</time>
         <div><b>CVE-2026-7273</b> (Zyxel) — in_kev: 1 → <b>0</b></div>
       </div>
-      <div class="ev">
-        <time>2026-12-17 12:03</time>
-        <div><b>CVE-2026-7273</b> (Zyxel) — description: Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request. → <b>A stack-based buffer overflow vulnerability in the CGI program of Zyxel GS1900-48HPv2 firmware versions through 2.90(ABTQ.1)C0 could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.</b></div>
-      </div>
-      <div class="ev">
-        <time>2026-12-17 12:02</time>
-        <div><b>CVE-2026-7273</b> (Zyxel) — in_kev: 0 → <b>1</b></div>
-      </div>
-      <div class="ev">
-        <time>2026-12-17 12:02</time>
-        <div><b>CVE-2026-7273</b> (Zyxel) — description: A stack-based buffer overflow vulnerability in the CGI program of Zyxel GS1900-48HPv2 firmware versions through 2.90(ABTQ.1)C0 could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request. → <b>Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.</b></div>
-      </div>
-      <div class="ev">
-        <time>2026-12-16 16:28</time>
-        <div><b>CVE-2026-124634</b> (Zyxel) — last_modified: 2026-12-15T15:17:58.150 → <b>2026-12-16T05:18:45.843</b></div>
-      </div>
-      <div class="ev">
-        <time>2026-12-16 16:28</time>
-        <div><b>CVE-2026-7273</b> (Zyxel) — in_kev: 1 → <b>0</b></div>
-      </div>
-      <div class="ev">
-        <time>2026-12-16 16:28</time>
-        <div><b>CVE-2026-7273</b> (Zyxel) — description: Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request. → <b>A stack-based buffer overflow vulnerability in the CGI program of Zyxel GS1900-48HPv2 firmware versions through 2.90(ABTQ.1)C0 could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.</b></div>
-      </div>
-      <div class="ev">
-        <time>2026-12-16 16:27</time>
-        <div><b>CVE-2026-7273</b> (Zyxel) — in_kev: 0 → <b>1</b></div>
-      </div>
-      <div class="ev">
-        <time>2026-12-16 16:27</time>
-        <div><b>CVE-2026-7273</b> (Zyxel) — description: A stack-based buffer overflow vulnerability in the CGI program of Zyxel GS1900-48HPv2 firmware versions through 2.90(ABTQ.1)C0 could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request. → <b>Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.</b></div>
-      </div>
     </div>
   </section>
 
@@ -2258,20 +2246,20 @@ resulting in a denial of service.</div>  </div>
       <span class="sec-note"><a href="#top">наверх</a></span>
     </div>
     <div class="card"><div class="runs">
-      <span class="run " title="">12-20 11:21 vendor:mikrotik <built-in method items of dict object at 0x7f35ca4b1340></span>
-      <span class="run " title="">12-20 11:21 vendor:ubiquiti <built-in method items of dict object at 0x7f35ca4b1300></span>
-      <span class="run " title="">12-20 11:21 nvd <built-in method items of dict object at 0x7f35ca4b12c0></span>
-      <span class="run " title="">12-20 11:21 curated <built-in method items of dict object at 0x7f35ca4b1280></span>
-      <span class="run " title="">12-20 11:20 kev <built-in method items of dict object at 0x7f35ca4b1240></span>
-      <span class="run " title="">12-19 11:13 vendor:mikrotik <built-in method items of dict object at 0x7f35ca4b0a80></span>
-      <span class="run " title="">12-19 11:13 vendor:ubiquiti <built-in method items of dict object at 0x7f35ca4b0a40></span>
-      <span class="run " title="">12-19 11:13 nvd <built-in method items of dict object at 0x7f35ca4b0a00></span>
-      <span class="run " title="">12-19 11:13 curated <built-in method items of dict object at 0x7f35ca4b09c0></span>
-      <span class="run " title="">12-19 11:12 kev <built-in method items of dict object at 0x7f35ca4b1200></span>
-      <span class="run " title="">12-18 11:45 vendor:ubiquiti <built-in method items of dict object at 0x7f35ca4b0180></span>
-      <span class="run " title="">12-18 11:45 nvd <built-in method items of dict object at 0x7f35ca4b0140></span>
-      <span class="run " title="">12-18 11:45 curated <built-in method items of dict object at 0x7f35ca4b0100></span>
-      <span class="run " title="">12-18 11:45 vendor:mikrotik <built-in method items of dict object at 0x7f35ca4b00c0></span>
+      <span class="run " title="">12-21 13:46 vendor:mikrotik <built-in method items of dict object at 0x7f46a47b13c0></span>
+      <span class="run " title="">12-21 13:46 vendor:ubiquiti <built-in method items of dict object at 0x7f46a47b1380></span>
+      <span class="run " title="">12-21 13:46 nvd <built-in method items of dict object at 0x7f46a47b1340></span>
+      <span class="run " title="">12-21 13:46 curated <built-in method items of dict object at 0x7f46a47b1300></span>
+      <span class="run " title="">12-21 13:45 kev <built-in method items of dict object at 0x7f46a47b12c0></span>
+      <span class="run " title="">12-20 11:21 vendor:mikrotik <built-in method items of dict object at 0x7f46a47b0b00></span>
+      <span class="run " title="">12-20 11:21 vendor:ubiquiti <built-in method items of dict object at 0x7f46a47b0ac0></span>
+      <span class="run " title="">12-20 11:21 nvd <built-in method items of dict object at 0x7f46a47b0a80></span>
+      <span class="run " title="">12-20 11:21 curated <built-in method items of dict object at 0x7f46a47b0a40></span>
+      <span class="run " title="">12-20 11:20 kev <built-in method items of dict object at 0x7f46a47b1280></span>
+      <span class="run " title="">12-19 11:13 vendor:mikrotik <built-in method items of dict object at 0x7f46a47b0200></span>
+      <span class="run " title="">12-19 11:13 vendor:ubiquiti <built-in method items of dict object at 0x7f46a47b01c0></span>
+      <span class="run " title="">12-19 11:13 nvd <built-in method items of dict object at 0x7f46a47b0180></span>
+      <span class="run " title="">12-19 11:13 curated <built-in method items of dict object at 0x7f46a47b0140></span>
     </div></div>
     <p class="note">
       Красным — источник, который упал; наведи курсор, чтобы увидеть ошибку. Прогон при этом
